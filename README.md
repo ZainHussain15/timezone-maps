@@ -14,6 +14,10 @@ Modern timezone map app built with Vite + React + TypeScript + Tailwind (shadcn/
 - `npm install`
 - `npm run dev`
 
+## Cloudflare Workers
+- Build the site with `bun run build`.
+- Deploy the generated `dist` directory with `npx wrangler deploy`.
+
 ## Notes
 - World country outlines are loaded from `world-atlas` via a CDN URL inside `src/components/world/WorldTimezoneMap.tsx`.
 - “UTC bands” are longitude-based (15° per hour); real borders/DST differ. City times use the browser `Intl` API with IANA timezones.
